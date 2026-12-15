@@ -1,3 +1,3 @@
 # Firstrepo
 This is my first Git repo
-Author - PG 
+Author - PG (First repository creation)
